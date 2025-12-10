@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exarlo | Cybersecurity Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" sizes="64x64" href="https://i.imgur.com/9PFDImY.png">
+</head>
+<body>
+
+    <!-- CRT Overlay Effect -->
+    <div class="scanlines"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-logo">&lt;Exarlo/&gt;</div>
+        <ul class="nav-links">
+            <li><a href="https://tempmail.exarlo.xyz/">./TempMail</a></li>
+            <li><a href="#about">./About</a></li>
+            <li><a href="#skills">./Skills</a></li>
+            <li><a href="#projects">./Projects</a></li>
+            <li><a href="#contact">./Contact</a></li>
+        </ul>
+        <div class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="hero" class="hero-section">
+        <div class="container">
+            <p class="terminal-alert"> > SYSTEM READY...</p>
+            <h1 class="glitch" data-text="EXARLO">EXARLO</h1>
+            <h2 class="hero-title">Cybersecurity Student | Reverse Engineering | Linux Power User</h2>
+            <div class="typing-container">
+                <span id="typing-text"></span><span class="cursor">_</span>
+            </div>
+            <div class="hero-btns">
+                <a href="#projects" class="btn primary-btn">View Operations</a>
+                <a href="#contact" class="btn secondary-btn">Initiate Uplink</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title"><span class="prompt">root@arch:~#</span> cat about.txt</h2>
+            <div class="terminal-window">
+                <div class="terminal-header">
+                    <div class="buttons">
+                        <span class="close"></span><span class="minimize"></span><span class="maximize"></span>
+                    </div>
+                    <div class="title">user@exarlo: ~</div>
+                </div>
+                <div class="terminal-body">
+                    <p>> I am a cybersecurity student with strong interest in offensive security, reverse engineering, and Android system-level development.</p>
+                    <p>> I primarily work on Linux, and focus on malware analysis, system behavior, and application security.</p>
+                    <p>> I develop reverse engineer binaries with x64dbg, and automate security processes using Python.</p>
+                    <p>> My long-term objective is to build a strong international cybersecurity profile.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS & TECHNOLOGIES SECTION -->
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title"><span class="prompt">root@arch:~#</span> ./list_tools.py --all</h2>
+            
+            <div class="tech-grid" id="tech-grid">
+                
+                <!-- Category: OS -->
+                <div class="tech-card" data-category="os">
+                    <div class="tech-header">
+                        <h3>💻 OPERATING SYSTEMS</h3>
+                        <span class="toggle-icon">+</span>
+                    </div>
+                    <div class="tech-content">
+                        <div class="tech-item" data-desc="Daily driver with Hyprland/Wayland customization">Arch Linux</div>
+                        <div class="tech-item" data-desc="Debian based system including ubuntu">Debian based linux</div>
+                        <div class="tech-item" data-desc="General administration & hardening">Linux</div>
+                        <div class="tech-item" data-desc="Processes, services, registry">Windows Internals</div>
+                        <div class="tech-item" data-desc="Rooted environment & ADB">Android System</div>
+                    </div>
+                </div>
+
+                <!-- Category: Network & Security -->
+                <div class="tech-card" data-category="network">
+                    <div class="tech-header">
+                        <h3>🧰 NETWORKING & SECURITY</h3>
+                        <span class="toggle-icon">+</span>
+                    </div>
+                    <div class="tech-content">
+                        <div class="tech-item" data-desc="Binary debugging & reverse engineering">x64dbg</div>
+                        <div class="tech-item" data-desc="Android privileged access via ADB">Shizuku</div>
+                        <div class="tech-item" data-desc="Network protocol analyzer">Wireshark</div>
+                        <div class="tech-item" data-desc="Network discovery & auditing">Nmap</div>
+                        <div class="tech-item" data-desc="Exploitation framework (Lab use)">Metasploit</div>
+                        <div class="tech-item" data-desc="Login cracker (Testing)">Hydra</div>
+                        <div class="tech-item" data-desc="Web proxy & fuzzing">Burp Suite</div>
+                    </div>
+                </div>
+
+                <!-- Category: System Utilities -->
+                <div class="tech-card" data-category="sys-utils">
+                    <div class="tech-header">
+                        <h3>⚙️ SYSTEM & SECURITY UTILS</h3>
+                        <span class="toggle-icon">+</span>
+                    </div>
+                    <div class="tech-content">
+                        <div class="tech-item">UFW</div>
+                        <div class="tech-item">SELinux / AppArmor</div>
+                        <div class="tech-item">Fail2Ban</div>
+                        <div class="tech-item">OpenVPN / WireGuard</div>
+                        <div class="tech-item">systemd hardening</div>
+                    </div>
+                </div>
+
+                <!-- Category: Programming -->
+                <div class="tech-card" data-category="coding">
+                    <div class="tech-header">
+                        <h3>🧠 PROGRAMMING</h3>
+                        <span class="toggle-icon">+</span>
+                    </div>
+                    <div class="tech-content">
+                        <div class="tech-item" data-desc="Primary language for automation">Python</div>
+                        <div class="tech-item" data-desc="Shell scripting & automation">Bash</div>
+                        <div class="tech-item" data-desc="Android App Development">Java / Kotlin</div>
+                        <div class="tech-item" data-desc="Web logic & DOM manipulation">JavaScript</div>
+                        <div class="tech-item" data-desc="Windows administration">PowerShell</div>
+                        <div class="tech-item" data-desc="Basic web development">HTML / JS / CSS</div>
+                    </div>
+                </div>
+
+                <!-- Category: DevOps -->
+                <div class="tech-card" data-category="devops">
+                    <div class="tech-header">
+                        <h3>🐳 DEVOPS & ENGINEERING</h3>
+                        <span class="toggle-icon">+</span>
+                    </div>
+                    <div class="tech-content">
+                        <div class="tech-item">Git / GitHub</div>
+                        <div class="tech-item">Docker</div>
+                        <div class="tech-item">GitHub Actions</div>
+                        <div class="tech-item">WebSockets</div>
+                        <div class="tech-item">JSON / JWT</div>
+                        <div class="tech-item">Encryption libraries</div>
+                    </div>
+                </div>
+
+                <!-- Category: Lab -->
+                <div class="tech-card" data-category="lab">
+                    <div class="tech-header">
+                        <h3>🧪 LAB ENVIRONMENT</h3>
+                        <span class="toggle-icon">+</span>
+                    </div>
+                    <div class="tech-content">
+                        <div class="tech-item">VirtualBox / VMware / Hyper-V</div>
+                        <div class="tech-item">Kali Linux</div>
+                        <div class="tech-item">Android Emulators</div>
+                        <div class="tech-item">ProxMox</div>
+                        <div class="tech-item">Windows / Ubuntu servers</div>
+                    </div>
+                </div>
+
+                <!-- Category: OSINT -->
+                <div class="tech-card" data-category="osint">
+                    <div class="tech-header">
+                        <h3>🔍 OSINT & INTEL</h3>
+                        <span class="toggle-icon">+</span>
+                    </div>
+                    <div class="tech-content">
+                        <div class="tech-item">Maltego</div>
+                        <div class="tech-item">theHarvester</div>
+                        <div class="tech-item">Recon-ng</div>
+                        <div class="tech-item">SpiderFoot</div>
+                        <div class="tech-item">ExifTool</div>
+                        <div class="tech-item">Shodan</div>
+                        <div class="tech-item">Censys</div>
+                    </div>
+                </div>
+
+                <!-- Category: Forensics -->
+                <div class="tech-card" data-category="forensics">
+                    <div class="tech-header">
+                        <h3>📊 MONITORING & FORENSICS</h3>
+                        <span class="toggle-icon">+</span>
+                    </div>
+                    <div class="tech-content">
+                        <div class="tech-item">Volatility</div>
+                        <div class="tech-item">Autopsy</div>
+                        <div class="tech-item">FTK Imager</div>
+                        <div class="tech-item">Procmon</div>
+                        <div class="tech-item">Regshot</div>
+                        <div class="tech-item">Event Viewer</div>
+                    </div>
+                </div>
+
+                <!-- Category: File Analysis -->
+                <div class="tech-card" data-category="analysis">
+                    <div class="tech-header">
+                        <h3>📂 FILE & BINARY ANALYSIS</h3>
+                        <span class="toggle-icon">+</span>
+                    </div>
+                    <div class="tech-content">
+                        <div class="tech-item">Ghidra</div>
+                        <div class="tech-item">PE-bear</div>
+                        <div class="tech-item">Resource Hacker</div>
+                        <div class="tech-item">UPX</div>
+                        <div class="tech-item">Strings / objdump</div>
+                        <div class="tech-item">Hex editors</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title"><span class="prompt">root@arch:~#</span> ./deploy_projects</h2>
+            
+            
+            <div class="projects-grid">
+                
+                <!-- FEATURED PROJECT 1: TempMail -->
+                <div class="project-card featured" data-category="tool web" onclick="openModal('p_tempmail')">
+                    <div class="card-header">
+                        <span class="icon">📧</span>
+                        <h3>TempMail Client</h3>
+                    </div>
+                    <p>Client-side disposable email interface with real-time polling.</p>
+                    <div class="tags">
+                        <span class="tag severity-high">Featured</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">GraphQL</span>
+                    </div>
+                    <!-- Details -->
+                    <div id="p_tempmail" class="modal-content-source" style="display:none;">
+                        <h3 class="modal-title">TempMail - Disposable Email Client</h3>
+                        <div class="modal-meta">
+                            <span class="status-badge active">Deployed</span>
+                            <span class="category-badge">Web Tool / Privacy</span>
+                        </div>
+                        <div class="modal-body-text">
+                            <p><strong>Goal:</strong> A client-side disposable email interface built on the Dropmail GraphQL API.</p>
+                            <h4>Features</h4>
+                            <ul>
+                                <li>Real-time inbox polling via GraphQL</li>
+                                <li>Automatic OTP regex extraction</li>
+                                <li>Zero-logging client-side architecture</li>
+                            </ul>
+                            <p><strong>Stack:</strong> JavaScript, Dropmail API</p>
+                            <p class="impact"><strong>Repo:</strong> <a href="https://github.com/exar1o/tempmail.exarlo.xyz" target="_blank">github.com/exar1o/tempmail.exarlo.xyz</a></p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FEATURED PROJECT 2: YT-Music-TUI -->
+                <div class="project-card featured" data-category="tool linux" onclick="openModal('p_yttui')">
+                    <div class="card-header">
+                        <span class="icon">📺</span>
+                        <h3>YT-Music TUI</h3>
+                    </div>
+                    <p>Terminal-based YouTube Music player utilizing mpv & yt-dlp.</p>
+                    <div class="tags">
+                        <span class="tag severity-high">Featured</span>
+                        <span class="tag">Python</span>
+                        <span class="tag">TUI</span>
+                    </div>
+                    <!-- Details -->
+                    <div id="p_yttui" class="modal-content-source" style="display:none;">
+                        <h3 class="modal-title">YouTube Music TUI Player</h3>
+                        <div class="modal-meta">
+                            <span class="status-badge active">Active Dev</span>
+                            <span class="category-badge">Linux / CLI Tool</span>
+                        </div>
+                        <div class="modal-body-text">
+                            <p><strong>Goal:</strong> A lightweight, audio-only music player for the terminal that filters non-music content.</p>
+                            <h4>Features</h4>
+                            <ul>
+                                <li>Curses-based TUI interface</li>
+                                <li>Uses <code>mpv</code> via unix sockets for control</li>
+                                <li>Filters reactions/tutorials for pure music experience</li>
+                            </ul>
+                            <p><strong>Stack:</strong> Python, mpv, yt-dlp</p>
+                            <p class="impact"><strong>Repo:</strong> <a href="https://github.com/exar1o/yt-music-tui" target="_blank">github.com/exar1o/yt-music-tui</a></p>
+                        </div>
+                    </div>
+                </div>
+                
+
+                <!-- Project 1: Android Firewall -->
+               
+        </div>
+    </section>
+
+    <!-- Modal Structure -->
+    <div id="project-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div id="modal-body">
+                <!-- Content injected by JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact & Platforms -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title"><span class="prompt">root@arch:~#</span> ssh exarlo@localhost</h2>
+            
+            <div class="contact-wrapper hidden">
+                <p class="terminal-text">Establishing secure connection...</p>
+                <p class="terminal-text">Connection established.</p>
+                
+                <div class="platform-links">
+                    <a href="https://github.com/exar1o" class="platform-card" target="_blank">
+                        <!-- GitHub Icon -->
+                        <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                        <span>GitHub</span>
+                    </a>
+                </div>
+
+                <div class="email-box">
+                    <span class="prompt">exarlo@portfolio:~$</span>
+                    <a href="mailto:ryanhamdaoui@proton.me" class="email-link">send_mail -t "ryanhamdaoui@proton.me"</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Designed & Built by Exarlo. <span class="footer-accent">NO SYSTEM IS SAFE.</span></p>
+        <p>&copy; 2025. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
